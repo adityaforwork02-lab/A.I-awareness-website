@@ -1,0 +1,313 @@
+* {
+    /* background-color:rgb(31, 27, 68);*/
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.heading {
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 30px;
+}
+
+
+nav a {
+    background-color: rgb(23, 27, 95);
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+    margin: 5px;
+
+}
+
+nav a:hover {
+    color: rgb(60, 165, 165);
+}
+
+.main_image {
+    height: 90vh;
+    background-image: url("ai_img.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+}
+
+.ai {
+
+    margin: 70px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+
+
+}
+
+.ai h1 {
+    color: white;
+    font-size: 90px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.ai p {
+    color: white;
+    font-size: 22px;
+    margin-top: 20px;
+
+}
+
+.aih {
+    color: rgb(39, 186, 220);
+}
+
+button {
+    background-color: rgb(23, 27, 95);
+    color: white;
+    margin: 10px;
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: rgb(60, 165, 165);
+
+
+}
+
+.buttonalign {
+    display: flex;
+    justify-content: row;
+}
+
+body {
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(17, 18, 48);
+    margin: 20px;
+    padding: 10px;
+}
+
+.section1 {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    gap: 10px;
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(7, 9, 89);
+
+}
+
+.section2 {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    gap: 10px;
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(7, 9, 89);
+
+}
+
+.section3 {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    gap: 10px;
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(7, 9, 89);
+
+}
+
+.section4 {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    gap: 10px;
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(7, 9, 89);
+
+}
+
+.section5 {
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    gap: 10px;
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(7, 9, 89);
+
+}
+
+.page2 {
+    font-size: 20px;
+}
+
+.chatgpt {
+    display: flex;
+    flex-direction: row;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    gap: 10px;
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(7, 9, 89);
+    font-size: 20px;
+
+
+}
+
+.claude {
+    display: flex;
+    flex-direction: row;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    gap: 10px;
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(7, 9, 89);
+    font-size: 20px;
+
+
+}
+
+.Gemini {
+    display: flex;
+    flex-direction: row;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    gap: 10px;
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(7, 9, 89);
+    font-size: 20px;
+}
+
+.grok {
+    display: flex;
+    flex-direction: row;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid white;
+    gap: 10px;
+    font-family: 'montserrat';
+    color: white;
+    background-color: rgb(7, 9, 89);
+    font-size: 20px;
+
+}
+
+table {
+    display: flex;
+    margin: 20px;
+    padding: 15px;
+    font-size: 20px;
+    font-family: 'montserrat';
+    background-color: rgb(7, 9, 89);
+    text-align: start;
+    flex-direction: column;
+    width: 70vh;
+}
+
+.adv {
+    display: flex;
+    justify-content: center;
+
+}
+
+.limi {
+    display: flex;
+    justify-content: center;
+
+}
+
+.table2 {
+    display: flex;
+    margin: 20px;
+    padding: 15px;
+    font-size: 20px;
+    font-family: 'montserrat';
+    background-color: rgb(7, 9, 89);
+    text-align: start;
+    flex-direction: column;
+    width: 70vh;
+
+}
+
+/* added for JavaScript features */
+.highlight {
+    border-color: rgb(60, 165, 165);
+    background-color: rgb(23, 27, 95);
+}
+
+#greeting {
+    margin: 0 0 10px 0;
+}
+
+/* sign up form */
+.signup_box {
+    width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid white;
+    background-color: rgb(7, 9, 89);
+    font-size: 20px;
+}
+
+.signup_box h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.signup_box label {
+    display: block;
+    margin-top: 12px;
+}
+
+.signup_box input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 1px solid white;
+}
+
+#message {
+    margin-top: 12px;
+    color: rgb(255, 120, 120);
+}
